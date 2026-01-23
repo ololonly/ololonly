@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on: high-performance backends with .NET 8, EF Core, PostgreSQL, and Dockerized environments<br>🤝 I’m looking to collaborate on: scalable web apps and open-source tools<br>🙌 I’m looking for help with: exploring advanced CI/CD practices and performance tuning<br>🌱 I’m currently learning: modern frontend patterns with React + TypeScript<br>💬 Ask me about: .NET, clean architecture, system design, smart home automation
+🔭 I’m currently working on: high-performance backends with .NET 8, EF Core, PostgreSQL, and Dockerized environments<br>🤝 I’m looking to collaborate on: scalable web apps and open-source tools<br>🙌 I’m looking for help with: exploring advanced CI/CD practices and performance tuning<br>🌱 I’m currently learning: Rust<br>💬 Ask me about: .NET, clean architecture, system design, smart home automation
 
 
 ## 🌐 Socials:
