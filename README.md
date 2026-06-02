@@ -17,7 +17,7 @@ EF Core · SQL Server · Clean Architecture
 
 ### 🌙 Everything else
 
-[**maratui**](https://github.com/ololonly/maratui) ⭐ 19 — espresso machine automation
+[**maratui**](https://github.com/ololonly/maratui) — espresso machine automation
 in Rust with a TUI interface running on ESP32, streaming live telemetry over MQTT.
 Because the Lelit Mara X deserves better tooling.
 
