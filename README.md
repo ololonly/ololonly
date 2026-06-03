@@ -10,8 +10,7 @@ Senior fullstack engineer based in Antalya, Turkey.
 top-5 pharmaceutical companies — integrated with Dynamics 365 Planner Premium via PSS
 Schedule API, Dataverse, and Azure Functions.
 
-C# · .NET 8 · React/TypeScript · Azure (Functions, Service Bus, Key Vault, App Insights)
-EF Core · SQL Server · Clean Architecture
+C# · .NET 10 · React/TypeScript · Azure
 
 ---
 
