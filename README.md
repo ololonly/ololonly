@@ -2,6 +2,8 @@
 
 Senior fullstack engineer based in Antalya, Turkey.
 
+🔗 [Resume / Portfolio](https://iam.waytoo.dev)
+
 ---
 
 ### 💼 Day job
@@ -33,4 +35,5 @@ Claude Code with custom sub-agent workflows · Cursor · GitHub Copilot
 
 📍 Antalya, Turkey · ☕ Espresso obsessive · 🏠 Home lab tinkerer
 
+[![Resume](https://img.shields.io/badge/Resume-iam.waytoo.dev-2ea44f?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://iam.waytoo.dev)
 [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ololonly)
