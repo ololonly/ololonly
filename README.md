@@ -2,8 +2,6 @@
 
 Senior fullstack engineer based in Antalya, Turkey.
 
-🔗 [Resume / Portfolio](https://iam.waytoo.dev)
-
 ---
 
 ### 💼 Day job
