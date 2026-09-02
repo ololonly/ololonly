@@ -6,11 +6,17 @@ Senior fullstack engineer based in Antalya, Turkey.
 
 ### 💼 Day job
 
-4 years at EPAM Systems building a Microsoft Project VSTO add-in for one of the world's
-top-5 pharmaceutical companies — integrated with Dynamics 365 Planner Premium via PSS
-Schedule API, Dataverse, and Azure Functions.
+TypeScript fullstack at EPAM Systems — corporate IT asset management portal for one of
+the world's top-5 pharmaceutical companies: SPFx component library on the front,
+Azure Functions (Node.js) on the back.
 
-C# · .NET 10 · React/TypeScript · Azure
+Also own DevOps for the team's migration to GitHub Enterprise: reusable CI/CD workflows
+(SPFx, Azure Functions, npm packages to JFrog Artifactory with automated releases and
+versioning), commit linting, and a Copilot plugin loaded with our team's context.
+
+Ex-.NET — 4 years building a C#/VSTO add-in for Microsoft Project before going full TypeScript.
+
+TypeScript · React · SPFx · Node.js · Azure Functions · GitHub Actions
 
 ---
 
@@ -27,7 +33,9 @@ IoT at home is where I break things without consequences.
 
 ### 🤖 AI tooling
 
-Claude Code with custom sub-agent workflows · Cursor · GitHub Copilot
+Claude Code · GitHub Copilot
+
+Certified: Anthropic Claude Architect · Google Gemini
 
 ---
 
